@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>23127318 - Le Ho Dan Anh - Layout0</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .container{
+            background-color: lightgray;
+            /* width: 80%; */
+            box-sizing: border-box;
+
+        }
+        .logo, nav, header, .sidebar, .bodyarea, footer, .main{
+            background-color: rgba(133, 133, 133, 0.51);
+            text-align: center;
+            padding: 1rem;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            width: 40%;
+            margin: 0 auto;
+            margin-top: 4px;
+            margin-bottom: 4px;  
+        }
+
+        .logo{
+            text-align: left;
+            font-size: 1.5rem;
+        }
+        
+        nav, footer{
+            padding: 2px;
+        }
+        main{
+            overflow: auto;
+            margin: 0 30%;
+            /* width: 80%; */
+            /* margin-left: 10%; */
+        }
+        
+        .sidebar{
+            float: left;
+            width: 40%;
+            min-height: 300px;
+            display: flex;
+            justify-content: center; 
+            align-items: center;     
+        }
+        .bodyarea{
+            float: right;
+            width: calc(60% - 1rem);
+            min-height: 300px;
+            display: flex;
+            justify-content: center; 
+            align-items: center;     
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">Logo</div>
+        <nav>Navigation</nav>
+        <header>Header/Banner</header>
+        <main>
+            <div class="sidebar">Sidebar</div>
+            <div class="bodyarea">Body Area</div>
+        </main>
+        <footer>Footer</footer>
+    </div>
+</body>
+</html>
